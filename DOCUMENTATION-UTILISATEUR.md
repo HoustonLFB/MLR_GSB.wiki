@@ -17,7 +17,7 @@ En haut de l&#39;écran se trouve un bandeau de navigation qui est présent sur 
 
 Sur toutes les autres pages se trouve le logo GSB qui quand cliqué redirige vers l&#39;accueil.
 
-## Formulaire rapport
+# Formulaire rapport
 
 Dans ce formulaire de création de rapport, plusieurs informations sont à saisir.
 
