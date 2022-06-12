@@ -1,8 +1,4 @@
-# DOCUMENTATION UTILISATEUR
-
-
-
-## Accès au site et connexion
+# Accès au site et connexion
 
 L&#39;accès au site se fait par son nom de domaine. Il suffit d&#39;ouvrir un navigateur et de rentrer l&#39;URL : https://mlr-gsb.site/.
 
@@ -13,7 +9,7 @@ La première page est la page de connexion. Chaque employé de GSB a un compte u
 
 Le système détecte automatiquement quelle est la position de l&#39;utilisateur et le redirige vers son accueil.
 
-## Accueil
+# Accueil
 
 Une fois connecté, l&#39;utilisateur est redirigé vers son accueil, plusieurs boutons sont affichés qui renvoient vers des pages.
 
@@ -37,11 +33,11 @@ Le visiteur peut également écrire un petit bilan du rapport.
 
 Une fois le rapport envoyé, un message de confirmation apparaît. S&#39;il y a une erreur, tel que deux fois le même médicaments ou date impossible, un message d&#39;erreur apparait.
 
-## Consultation des données : médicaments et praticiens
+# Consultation des données : médicaments et praticiens
 
 Il existe deux pages affichant les informations des médicaments et des praticiens. Ces informations ne peuvent être modifiées par les visiteurs mais seulement consultées.
 
-## Consultation et modification des données : rapports de visite
+# Consultation et modification des données : rapports de visite
 
 
 A gauche de chaque ligne correspondant à un rapport se trouve une case à cocher, le visiteur peut sélectionner des rapports et en cliquant les boutons en haut à gauche du tableau, les supprimer ou les modifier. (Il est possible de supprimer et de modifier plusieurs rapports à la fois.)
