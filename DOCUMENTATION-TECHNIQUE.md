@@ -1,11 +1,3 @@
-# Arborescence du site
-
-![](RackMultipart20220612-1-ar3glq_html_ad81c3cca470352d.png)
-
-# Base de données
-
-![](RackMultipart20220612-1-ar3glq_html_600270bd9eb651a3.png)
-
 # Accès au site et connexion
 
 Le système de connexion est anti injection SQL de plusieurs manières :
